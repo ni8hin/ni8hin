@@ -29,7 +29,7 @@ jobs:
           max_post_count: 3
           custom_tags: "videoId/yt:videoId/"
           date_format: "mmm d, yyyy"
-          template: '<td width="33%" valign="top"><a href="$url"><img src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" width="100%" alt="$title" /></a><br/><a href="$url">$title</a><br/><sub>$date</sub></td>'
+          template: '<a href="$url"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-$counter.svg" width="32%" alt="$title" /></a> '
           commit_message: "chore(profile): refresh latest videos"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
@@ -48,7 +48,7 @@ jobs:
           enable_keepalive: false
 
   graphics:
-    name: Stats card
+    name: Stats and video cards
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -58,12 +58,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Render video cards
+        run: python3 .github/scripts/render_videos.py --playlist UULFxyFLwNkmDEi4dkEWE6VyFA --out dist --count 3
+
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore(profile): refresh stats card"
+          commit_message: "chore(profile): refresh stats and video cards"
           jekyll: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
