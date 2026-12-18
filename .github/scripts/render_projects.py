@@ -66,7 +66,7 @@ def tile(p):
 
 def update_readme(path, projects):
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d")
-    links = "".join(f'<a href="{p["url"]}"><img src="{RAW}/project-{i}.svg?v={stamp}-{p["name"]}" width="207" height="112" '
+    links = "".join(f'<a href="{p["url"]}"><img src="{RAW}/project-{i}.svg?v={stamp}-{p["name"]}" '
                     f'alt="{escape(p["name"])}" /></a>' for i, p in enumerate(projects, 1))
     text = open(path).read()
     new, n = re.subn(r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->",
