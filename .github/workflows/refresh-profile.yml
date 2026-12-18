@@ -28,7 +28,8 @@ jobs:
           feed_list: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxyFLwNkmDEi4dkEWE6VyFA"
           max_post_count: 3
           custom_tags: "videoId/yt:videoId/"
-          template: '<a href="$url" title="$title"><img width="32%" src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" alt="$title" /></a> '
+          date_format: "mmm d, yyyy"
+          template: '<td width="33%" valign="top"><a href="$url"><img src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" width="100%" alt="$title" /></a><br/><a href="$url">$title</a><br/><sub>$date</sub></td>'
           commit_message: "chore(profile): refresh latest videos"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
