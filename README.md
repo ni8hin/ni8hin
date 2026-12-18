@@ -22,9 +22,11 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 
 ### Latest videos
 
-<p>
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=XEZ9NOVGD_I" title="Monitoring vs Observability: All Green but Still Slow?"><img width="32%" src="https://i.ytimg.com/vi/XEZ9NOVGD_I/mqdefault.jpg" alt="Monitoring vs Observability: All Green but Still Slow?" /></a><a href="https://www.youtube.com/watch?v=UKp5_KETc0M" title="if, else and else-if in Java &lpar;Make Decisions!&rpar; | Java for Beginners #7"><img width="32%" src="https://i.ytimg.com/vi/UKp5_KETc0M/mqdefault.jpg" alt="if, else and else-if in Java &lpar;Make Decisions!&rpar; | Java for Beginners #7" /></a><a href="https://www.youtube.com/watch?v=z7GQYg48tOg" title="AWS ALB vs NLB: Which Load Balancer Do You Actually Need?"><img width="32%" src="https://i.ytimg.com/vi/z7GQYg48tOg/mqdefault.jpg" alt="AWS ALB vs NLB: Which Load Balancer Do You Actually Need?" /></a><!-- YOUTUBE:END -->
-</p>
+<table>
+<tr>
+<!-- YOUTUBE:START --><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=XEZ9NOVGD_I"><img src="https://i.ytimg.com/vi/XEZ9NOVGD_I/mqdefault.jpg" width="100%" alt="Monitoring vs Observability: All Green but Still Slow?" /></a><br/><a href="https://www.youtube.com/watch?v=XEZ9NOVGD_I">Monitoring vs Observability: All Green but Still Slow?</a><br/><sub>Dec 18, 2026</sub></td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=UKp5_KETc0M"><img src="https://i.ytimg.com/vi/UKp5_KETc0M/mqdefault.jpg" width="100%" alt="if, else and else-if in Java (Make Decisions!) | Java for Beginners #7" /></a><br/><a href="https://www.youtube.com/watch?v=UKp5_KETc0M">if, else and else-if in Java (Make Decisions!) | Java for Beginners #7</a><br/><sub>Dec 18, 2026</sub></td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=z7GQYg48tOg"><img src="https://i.ytimg.com/vi/z7GQYg48tOg/mqdefault.jpg" width="100%" alt="AWS ALB vs NLB: Which Load Balancer Do You Actually Need?" /></a><br/><a href="https://www.youtube.com/watch?v=z7GQYg48tOg">AWS ALB vs NLB: Which Load Balancer Do You Actually Need?</a><br/><sub>Dec 17, 2026</sub></td><!-- YOUTUBE:END -->
+</tr>
+</table>
 
 ### Latest writing
 
