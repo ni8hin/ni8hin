@@ -1,6 +1,8 @@
 <div align="center">
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/banner-mobile-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/banner-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/banner-light.svg" />
   <img src="https://raw.githubusercontent.com/ni8hin/ni8hin/main/assets/banner-dark.svg" alt="ni8hin: Code. Cloud. Create. Conquer." width="100%" />
