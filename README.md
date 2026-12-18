@@ -37,10 +37,10 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 
 ### Projects
 
-- **[migr8](https://github.com/ni8hin/migr8)** · safe PostgreSQL and Supabase migrations, as an MCP server
-- **[differenti8](https://github.com/ni8hin/differenti8)** · compares how two versions of a project behave before release
-- **[ansible-aws](https://github.com/ni8hin/Ansible-Playbook-for-Automated-AWS-Infrastructure-Provisioning-and-Termination)** · provision and tear down an AWS web stack with Ansible
-- **[packer-terraform](https://github.com/ni8hin/AWS-Infrastructure-Configuration-for-Web-Server-Deployment-with-Packer)** · golden AMI with Packer, infrastructure with Terraform
+<a href="https://github.com/ni8hin?tab=repositories"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ni8hin/ni8hin/output/projects-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/projects.svg" alt="Featured projects: migr8, differenti8, ansible-aws, packer-terraform" width="100%" />
+</picture></a>
 
 ### Activity
 
