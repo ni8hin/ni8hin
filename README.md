@@ -29,9 +29,9 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest writing
 
 <!-- ARTICLES:START -->
-- [OpenShift vs Kubernetes: What OpenShift Actually Adds](https://ni8hin.com/archive/openshift-vs-kubernetes-what-openshift-actually-adds) <sub>&nbsp;·&nbsp;Dec 18, 2026</sub>
-- [What Is a Kubernetes Pod, and Why Not Just a Container?](https://ni8hin.com/archive/what-is-a-kubernetes-pod-and-why-not-just-a-container) <sub>&nbsp;·&nbsp;Dec 11, 2026</sub>
-- [AWS VPC Explained: Subnets, Route Tables, IGW and NAT Gateway](https://ni8hin.com/archive/aws-vpc-explained-subnets-route-tables-igw-and-nat-gateway) <sub>&nbsp;·&nbsp;Dec 4, 2026</sub><!-- ARTICLES:END -->
+<a href="https://ni8hin.com/archive/openshift-vs-kubernetes-what-openshift-actually-adds">OpenShift vs Kubernetes: What OpenShift Actually Adds</a> <sub>&nbsp;·&nbsp;Dec 18, 2026</sub><br/>
+<a href="https://ni8hin.com/archive/what-is-a-kubernetes-pod-and-why-not-just-a-container">What Is a Kubernetes Pod, and Why Not Just a Container?</a> <sub>&nbsp;·&nbsp;Dec 11, 2026</sub><br/>
+<a href="https://ni8hin.com/archive/aws-vpc-explained-subnets-route-tables-igw-and-nat-gateway">AWS VPC Explained: Subnets, Route Tables, IGW and NAT Gateway</a> <sub>&nbsp;·&nbsp;Dec 4, 2026</sub><br/><!-- ARTICLES:END -->
 
 ### Projects
 
