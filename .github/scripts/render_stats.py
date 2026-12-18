@@ -119,11 +119,10 @@ def render(u, t):
     stars = sum(n["stargazerCount"] for n in u["repositories"]["nodes"])
     stats = [("Contributions", fmt(cal["totalContributions"])),
              ("Commits", fmt(cc["totalCommitContributions"])),
-             ("Pull requests", fmt(cc["totalPullRequestContributions"])),
              ("Best streak", f"{best_streak(days)}d"),
              ("Stars earned", fmt(stars)),
              ("Public repos", fmt(u["repositories"]["totalCount"]))]
-    W, H, pad, gap = 640, 262, 20, 8
+    W, H, pad, gap = 640, 262, 20, 10
     sans = "system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
     mono = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '

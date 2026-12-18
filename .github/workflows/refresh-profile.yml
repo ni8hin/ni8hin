@@ -40,14 +40,14 @@ jobs:
           feed_list: "https://ni8hin.com/rss.xml"
           max_post_count: 3
           date_format: "mmm d, yyyy"
-          template: "$newline- [$title]($url) <sub>&nbsp;·&nbsp;$date</sub>"
+          template: "$newline<a href=\"$url\">$title</a> <sub>&nbsp;·&nbsp;$date</sub><br/>"
           commit_message: "chore(profile): refresh latest articles"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
           enable_keepalive: false
 
   graphics:
-    name: Stats and snake
+    name: Stats card
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -57,20 +57,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Render contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#4fe3d0&color_dots=#0f2633,#0f4f55,#14897f,#2fc2ad,#8bd17c
-            dist/snake-light.svg?palette=github-light&color_snake=#0f9c8b&color_dots=#e3eef1,#b5e8df,#6fd3c2,#22ad99,#3f8f33
-
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore(profile): refresh stats and snake"
+          commit_message: "chore(profile): refresh stats card"
           jekyll: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
