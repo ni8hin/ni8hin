@@ -1,0 +1,76 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "37 1 * * *" # daily, 07:07 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    name: Videos and articles
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest YouTube videos (long-form only)
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: YOUTUBE
+          # UULF… is the channel's uploads playlist without Shorts.
+          # For Shorts too, use: https://www.youtube.com/feeds/videos.xml?channel_id=UCxyFLwNkmDEi4dkEWE6VyFA
+          feed_list: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxyFLwNkmDEi4dkEWE6VyFA"
+          max_post_count: 3
+          custom_tags: "videoId/yt:videoId/"
+          template: '<a href="$url" title="$title"><img width="32%" src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" alt="$title" /></a> '
+          commit_message: "chore(profile): refresh latest videos"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Latest articles
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: ARTICLES
+          feed_list: "https://ni8hin.com/rss.xml"
+          max_post_count: 3
+          date_format: "mmm d, yyyy"
+          template: "$newline- [$title]($url) <sub>&nbsp;·&nbsp;$date</sub>"
+          commit_message: "chore(profile): refresh latest articles"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          enable_keepalive: false
+
+  graphics:
+    name: Stats and snake
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render stats cards
+        run: python3 .github/scripts/render_stats.py --login "${{ github.repository_owner }}" --out dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Render contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#4fe3d0&color_dots=#0f2633,#0f4f55,#14897f,#2fc2ad,#8bd17c
+            dist/snake-light.svg?palette=github-light&color_snake=#0f9c8b&color_dots=#e3eef1,#b5e8df,#6fd3c2,#22ad99,#3f8f33
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore(profile): refresh stats and snake"
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

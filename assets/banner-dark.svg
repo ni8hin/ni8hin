@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ni8hin. Code. Cloud. Create. Conquer.">
+<title>ni8hin: Code. Cloud. Create. Conquer.</title>
+<defs>
+<radialGradient id="g1" cx="1040" cy="160" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4fe3d0" stop-opacity="0.16"/><stop offset="1" stop-color="#4fe3d0" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="140" cy="40" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8bd17c" stop-opacity="0.080"/><stop offset="1" stop-color="#8bd17c" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4fe3d0" fill-opacity="0.07"/></pattern>
+<linearGradient id="n8g" x1="202" y1="89" x2="342" y2="310" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#56E8C6"/><stop offset="1" stop-color="#92DF8D"/></linearGradient>
+<linearGradient id="orb" x1="0" x2="1"><stop offset="0" stop-color="#4fe3d0" stop-opacity=".1"/><stop offset=".5" stop-color="#4fe3d0" stop-opacity=".9"/><stop offset="1" stop-color="#8bd17c" stop-opacity=".2"/></linearGradient>
+<mask id="mTop"><rect width="400" height="400" fill="#fff"/><path d="M 272 89 A 43 43 0 1 0 272 175 A 43 43 0 1 0 272 89 Z M 272 115.5 A 16.5 16.5 0 1 1 272 148.5 A 16.5 16.5 0 1 1 272 115.5 Z" fill="#000" fill-rule="evenodd"/></mask>
+<mask id="mBot"><rect width="400" height="400" fill="#fff"/><path d="M 272 170 A 70 70 0 1 0 272 310 A 70 70 0 1 0 272 170 Z M 272 213 A 27 27 0 1 1 272 267 A 27 27 0 1 1 272 213 Z" fill="#000" fill-rule="evenodd"/></mask>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="type"><rect x="336" y="174" height="56" width="0"><animate attributeName="width" dur="11.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0727;0.0805;0.0882;0.0959;0.1036;0.1114;0.1191;0.1268;0.1345;0.1423;0.1500;0.1577;0.1655;0.1732;0.1809;0.1886;0.1964;0.2041;0.2118;0.2195;0.2273;0.2350;0.2427;0.2505;0.2582;0.2659;0.2736;0.2814;0.2891;0.7636;0.7664;0.7691;0.7718;0.7745;0.7773;0.7800;0.7827;0.7855;0.7882;0.7909;0.7936;0.7964;0.7991;0.8018;0.8045;0.8073;0.8100;0.8127;0.8155;0.8182;0.8209;0.8236;0.8264;0.8291;0.8318;0.8345;0.8373;0.8400" values="0.0;19.2;38.4;57.6;76.8;96.0;115.2;134.4;153.6;172.8;192.0;211.2;230.4;249.6;268.8;288.0;307.2;326.4;345.6;364.8;384.0;403.2;422.4;441.6;460.8;480.0;499.2;518.4;537.6;556.8;537.6;518.4;499.2;480.0;460.8;441.6;422.4;403.2;384.0;364.8;345.6;326.4;307.2;288.0;268.8;249.6;230.4;211.2;192.0;172.8;153.6;134.4;115.2;96.0;76.8;57.6;38.4;19.2;0.0"/></rect></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="319" rx="22" fill="#06101a" stroke="#12283a"/>
+<rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#dots)"/>
+<rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#g1)"/>
+<rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#g2)"/>
+
+<g transform="translate(70 88) scale(0.5) translate(-62 -75)">
+  <path d="M 72 309 L 72 206 A 61 61 0 0 1 194 206 L 194 309 L 148 309 L 148 206 A 15 15 0 0 0 118 206 L 118 309 Z" fill="#E4ECEB"/>
+  <g filter="url(#glow)">
+    <path d="M 272 170 A 70 70 0 1 0 272 310 A 70 70 0 1 0 272 170 Z M 272 213 A 27 27 0 1 1 272 267 A 27 27 0 1 1 272 213 Z" fill="url(#n8g)" fill-rule="evenodd" mask="url(#mTop)"/>
+    <path d="M 272 89 A 43 43 0 1 0 272 175 A 43 43 0 1 0 272 89 Z M 272 115.5 A 16.5 16.5 0 1 1 272 148.5 A 16.5 16.5 0 1 1 272 115.5 Z" fill="url(#n8g)" fill-rule="evenodd" mask="url(#mBot)"/>
+  </g>
+</g>
+<line x1="248" y1="96" x2="248" y2="224" stroke="#4fe3d0" stroke-opacity=".3"/>
+
+<text x="296" y="126" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-1" fill="#e4eceb">ni8hin</text>
+<text x="298" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" letter-spacing="1" fill="#7f97a6">DevOps &amp; Cloud Engineer</text>
+
+<text x="298" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="32" font-weight="700" fill="#8bd17c">&#x276F;</text>
+<g clip-path="url(#type)"><text x="336" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="32" textLength="556.8" lengthAdjust="spacingAndGlyphs" fill="#e4eceb">Code<tspan fill="#f2c36b">.</tspan> Cloud<tspan fill="#f2c36b">.</tspan> Create<tspan fill="#f2c36b">.</tspan> Conquer<tspan fill="#f2c36b">.</tspan></text></g>
+<rect x="338" y="187" width="15" height="33" rx="2" fill="#4fe3d0">
+  <animate attributeName="x" dur="11.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000;0.0727;0.0805;0.0882;0.0959;0.1036;0.1114;0.1191;0.1268;0.1345;0.1423;0.1500;0.1577;0.1655;0.1732;0.1809;0.1886;0.1964;0.2041;0.2118;0.2195;0.2273;0.2350;0.2427;0.2505;0.2582;0.2659;0.2736;0.2814;0.2891;0.7636;0.7664;0.7691;0.7718;0.7745;0.7773;0.7800;0.7827;0.7855;0.7882;0.7909;0.7936;0.7964;0.7991;0.8018;0.8045;0.8073;0.8100;0.8127;0.8155;0.8182;0.8209;0.8236;0.8264;0.8291;0.8318;0.8345;0.8373;0.8400" values="338.0;357.2;376.4;395.6;414.8;434.0;453.2;472.4;491.6;510.8;530.0;549.2;568.4;587.6;606.8;626.0;645.2;664.4;683.6;702.8;722.0;741.2;760.4;779.6;798.8;818.0;837.2;856.4;875.6;894.8;875.6;856.4;837.2;818.0;798.8;779.6;760.4;741.2;722.0;702.8;683.6;664.4;645.2;626.0;606.8;587.6;568.4;549.2;530.0;510.8;491.6;472.4;453.2;434.0;414.8;395.6;376.4;357.2;338.0"/>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.05s" repeatCount="indefinite"/>
+</rect>
+<text x="298" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#4fe3d0" fill-opacity=".85">ni8hin.com</text>
+
+<g transform="translate(1040 160)" fill="none">
+  <circle r="80" stroke="#4fe3d0" stroke-opacity=".45" stroke-width="1.3"/>
+  <ellipse rx="80" ry="22" stroke="#4fe3d0" stroke-opacity=".22"/>
+  <ellipse rx="70" ry="13" cy="-40" stroke="#4fe3d0" stroke-opacity=".12"/>
+  <ellipse rx="70" ry="13" cy="40" stroke="#4fe3d0" stroke-opacity=".12"/>
+  <ellipse rx="80" ry="80" stroke="#4fe3d0" stroke-opacity=".28">
+    <animate attributeName="rx" values="80;0;80" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="40" ry="80" stroke="#4fe3d0" stroke-opacity=".18">
+    <animate attributeName="rx" values="40;80;0;40" keyTimes="0;.25;.75;1" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <g transform="rotate(-16)">
+    <ellipse id="orbit" rx="138" ry="40" stroke="url(#orb)" stroke-width="1.4"/>
+    <circle r="5" fill="#4fe3d0" filter="url(#glow)">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M138,0 A138,40 0 1,1 -138,0 A138,40 0 1,1 138,0"/>
+    </circle>
+  </g>
+  <g transform="rotate(22)">
+    <ellipse rx="108" ry="26" stroke="#f2c36b" stroke-opacity=".25" stroke-dasharray="2 7"/>
+    <circle r="3" fill="#f2c36b">
+      <animateMotion dur="11s" repeatCount="indefinite" path="M-108,0 A108,26 0 1,1 108,0 A108,26 0 1,1 -108,0"/>
+    </circle>
+  </g>
+</g>
+</svg>
