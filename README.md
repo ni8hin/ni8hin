@@ -23,7 +23,7 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest videos
 
 <p>
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=XEZ9NOVGD_I"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32%" alt="Monitoring vs Observability: All Green but Still Slow?" /></a> <a href="https://www.youtube.com/watch?v=UKp5_KETc0M"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32%" alt="if, else and else-if in Java &lpar;Make Decisions!&rpar; | Java for Beginners #7" /></a> <a href="https://www.youtube.com/watch?v=z7GQYg48tOg"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32%" alt="AWS ALB vs NLB: Which Load Balancer Do You Actually Need?" /></a> <!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=XEZ9NOVGD_I"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32%" alt="Monitoring vs Observability: All Green but Still Slow?" /></a><a href="https://www.youtube.com/watch?v=UKp5_KETc0M"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32%" alt="if, else and else-if in Java &lpar;Make Decisions!&rpar; | Java for Beginners #7" /></a><a href="https://www.youtube.com/watch?v=z7GQYg48tOg"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32%" alt="AWS ALB vs NLB: Which Load Balancer Do You Actually Need?" /></a><!-- YOUTUBE:END -->
 </p>
 
 ### Latest writing
