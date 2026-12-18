@@ -38,8 +38,9 @@ def card(v):
     sans = "system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
     text = "".join(f'<text x="14" y="{206 + i * 19}" font-family="{sans}" font-size="14.5" font-weight="600" '
                    f'fill="#e4eceb">{escape(l)}</text>' for i, l in enumerate(lines))
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" '
-            f'viewBox="0 0 {W} {H}" role="img" aria-label="{escape(v["title"])}">'
+    gap = 12  # transparent margin on each side, so cards never touch
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W + 2 * gap}" height="{H}" '
+            f'viewBox="{-gap} 0 {W + 2 * gap} {H}" role="img" aria-label="{escape(v["title"])}">'
             f'<title>{escape(v["title"])}</title>'
             f'<defs><clipPath id="c"><path d="M{r},0 H{W-r} A{r},{r} 0 0 1 {W},{r} V{TH} H0 V{r} A{r},{r} 0 0 1 {r},0 Z"/></clipPath></defs>'
             f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="{r}" fill="#0c1c2a" stroke="#1d3446"/>'
