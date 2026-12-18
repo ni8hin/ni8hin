@@ -40,7 +40,7 @@ jobs:
           feed_list: "https://ni8hin.com/rss.xml"
           max_post_count: 3
           date_format: "mmm d, yyyy"
-          template: "$newline<a href=\"$url\">$title</a> <sub>&nbsp;·&nbsp;$date</sub><br/>"
+          template: "$newline- [$title]($url) <sub>&nbsp;·&nbsp;$date</sub>"
           commit_message: "chore(profile): refresh latest articles"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
