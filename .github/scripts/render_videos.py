@@ -73,8 +73,15 @@ def main():
     ap.add_argument("--count", type=int, default=3)
     ap.add_argument("--sample", action="store_true")
     a = ap.parse_args()
-    vids = sample(a.count) if a.sample else latest(a.playlist, a.count)
     os.makedirs(a.out, exist_ok=True)
+    try:
+        vids = sample(a.count) if a.sample else latest(a.playlist, a.count)
+    except Exception as e:  # YouTube occasionally refuses CI servers
+        kept = all(os.path.exists(os.path.join(a.out, f"video-{i}.svg")) for i in range(1, a.count + 1))
+        print(f"::warning::YouTube feed unavailable ({e}); {'keeping previous cards' if kept else 'no previous cards to keep'}")
+        if kept:
+            return
+        raise
     for i, v in enumerate(vids, 1):
         with open(os.path.join(a.out, f"video-{i}.svg"), "w") as f:
             f.write(card(v))
