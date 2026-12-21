@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Latest YouTube videos (long-form only)
+        # YouTube sometimes refuses GitHub's servers (HTTP 503). Don't let that stop the rest.
+        continue-on-error: true
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: YOUTUBE
@@ -35,6 +37,7 @@ jobs:
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Latest articles
+        continue-on-error: true
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: ARTICLES
@@ -50,11 +53,18 @@ jobs:
   graphics:
     name: Stats, video and project cards
     needs: feeds  # run after the feeds job so both never push main at once
+    if: ${{ always() }}  # still refresh stats and projects if a feed failed
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main  # include the commits the feeds job just pushed
+
+      - name: Start from the current images
+        # If a source is down today, its previous image is kept instead of disappearing.
+        run: |
+          mkdir -p dist
+          if git fetch --depth 1 origin output; then git archive FETCH_HEAD | tar -x -C dist; fi
 
       - name: Pick and render featured projects
         run: python3 .github/scripts/render_projects.py --out dist --readme README.md --count 4
