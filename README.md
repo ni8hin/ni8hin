@@ -25,7 +25,7 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest videos
 
 <p>
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=z0yVgywFxtA"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="Kubernetes Namespaces and Resource Quotas: Stop One Team Eating the Cluster" /></a><a href="https://www.youtube.com/watch?v=Wg8cnsraKds"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="while vs do-while Loops in Java &lpar;Digit Programs!&rpar; | Java for Beginners #10" /></a><a href="https://www.youtube.com/watch?v=jAU8qIJ2CGg"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="GitFlow vs Trunk-Based Development: Which One Fits Your Team?" /></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=DjeIjK7P4TU"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="Write Your First Java Class: State &amp; Behaviour | Java for Beginners #14" /></a><a href="https://www.youtube.com/watch?v=cWx2JTBjljk"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="Docker Volumes vs Bind Mounts: Where Your Data Really Lives" /></a><a href="https://www.youtube.com/watch?v=QPJOMEY-Lic"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="Java Pattern Programs: Stars, Numbers &amp; Pyramid | Java for Beginners #13" /></a><!-- YOUTUBE:END -->
 </p>
 
 ### Latest writing
