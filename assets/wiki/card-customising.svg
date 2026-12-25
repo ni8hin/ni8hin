@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="108" viewBox="-6 -6 212 108" role="img" aria-label="Customising"><title>Customising</title>
+<rect x=".5" y=".5" width="199" height="95" rx="12" fill="#0c1c2a" stroke="#1d3446"/>
+<rect x="14" y="14" width="30" height="30" rx="8" fill="#06101a" stroke="#1d3446"/>
+<g transform="translate(20 20) scale(.75)" fill="none" stroke="#4fe3d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></g>
+<text x="54" y="34" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e4eceb">Customising</text>
+<text x="14" y="66" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#a9bcc6">Icons, links, feeds,</text>
+<text x="14" y="81" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#a9bcc6">counts and colours.</text>
+</svg>
