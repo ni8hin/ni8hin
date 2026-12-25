@@ -38,7 +38,7 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Projects
 
 <p>
-<!-- PROJECTS:START --><a href="https://github.com/ni8hin/differenti8"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-1.svg?v=20261224-differenti8" alt="differenti8" /></a><a href="https://github.com/ni8hin/migr8"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-2.svg?v=20261224-migr8" alt="migr8" /></a><a href="https://github.com/ni8hin/k8s"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-3.svg?v=20261224-k8s" alt="k8s" /></a><a href="https://github.com/ni8hin/devops-flask-docker-playbook"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-4.svg?v=20261224-devops-flask-docker-playbook" alt="devops-flask-docker-playbook" /></a><!-- PROJECTS:END -->
+<!-- PROJECTS:START --><a href="https://github.com/ni8hin/differenti8"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-1.svg?v=20261225-differenti8" alt="differenti8" /></a><a href="https://github.com/ni8hin/migr8"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-2.svg?v=20261225-migr8" alt="migr8" /></a><a href="https://github.com/ni8hin/k8s"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-3.svg?v=20261225-k8s" alt="k8s" /></a><a href="https://github.com/ni8hin/devops-flask-docker-playbook"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/project-4.svg?v=20261225-devops-flask-docker-playbook" alt="devops-flask-docker-playbook" /></a><!-- PROJECTS:END -->
 </p>
 
 ### Activity
