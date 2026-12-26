@@ -31,9 +31,9 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest writing
 
 <!-- ARTICLES:START -->
+- [Kubernetes Services: ClusterIP vs NodePort vs LoadBalancer](https://ni8hin.com/archive/kubernetes-services-clusterip-vs-nodeport-vs-loadbalancer) <sub>&nbsp;·&nbsp;Dec 26, 2026</sub>
 - [How HTTPS Works: The TLS Handshake Step by Step](https://ni8hin.com/archive/how-https-works-the-tls-handshake-step-by-step) <sub>&nbsp;·&nbsp;Dec 20, 2026</sub>
-- [OpenShift vs Kubernetes: What OpenShift Actually Adds](https://ni8hin.com/archive/openshift-vs-kubernetes-what-openshift-actually-adds) <sub>&nbsp;·&nbsp;Dec 18, 2026</sub>
-- [What Is a Kubernetes Pod, and Why Not Just a Container?](https://ni8hin.com/archive/what-is-a-kubernetes-pod-and-why-not-just-a-container) <sub>&nbsp;·&nbsp;Dec 11, 2026</sub><!-- ARTICLES:END -->
+- [OpenShift vs Kubernetes: What OpenShift Actually Adds](https://ni8hin.com/archive/openshift-vs-kubernetes-what-openshift-actually-adds) <sub>&nbsp;·&nbsp;Dec 18, 2026</sub><!-- ARTICLES:END -->
 
 ### Projects
 
