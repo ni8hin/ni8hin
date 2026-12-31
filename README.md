@@ -25,7 +25,7 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest videos
 
 <p>
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=5ABsLMkVen0"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="TCP vs UDP: Why Your Video Call Jumps Ahead" /></a><a href="https://www.youtube.com/watch?v=EF-BDpTjEC4"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="Java Methods Explained: Declare, Call, Return | Java for Beginners #18" /></a><a href="https://www.youtube.com/watch?v=h77fDsm04vM"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="How a Load Balancer Decides Where Your Traffic Goes" /></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=9AjHL4mcKvY"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="Pure vs Impure Methods &amp; Pass by Value in Java | Java for Beginners #19" /></a><a href="https://www.youtube.com/watch?v=3823g1T6KiM"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="The TCP Three-Way Handshake Explained &lpar;SYN, SYN-ACK, ACK&rpar;" /></a><a href="https://www.youtube.com/watch?v=5ABsLMkVen0"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="TCP vs UDP: Why Your Video Call Jumps Ahead" /></a><!-- YOUTUBE:END -->
 </p>
 
 ### Latest writing
