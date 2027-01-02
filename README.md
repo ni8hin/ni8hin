@@ -31,9 +31,9 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest writing
 
 <!-- ARTICLES:START -->
+- [AWS IAM Explained: Users, Groups, Roles and Policies](https://ni8hin.com/archive/aws-iam-explained-users-groups-roles-and-policies) <sub>&nbsp;·&nbsp;Jan 1, 2027</sub>
 - [Azure Basics: Tenants, Subscriptions, Resource Groups](https://ni8hin.com/archive/azure-basics-tenants-subscriptions-resource-groups) <sub>&nbsp;·&nbsp;Jan 1, 2027</sub>
-- [Kubernetes Services: ClusterIP vs NodePort vs LoadBalancer](https://ni8hin.com/archive/kubernetes-services-clusterip-vs-nodeport-vs-loadbalancer) <sub>&nbsp;·&nbsp;Dec 26, 2026</sub>
-- [How HTTPS Works: The TLS Handshake Step by Step](https://ni8hin.com/archive/how-https-works-the-tls-handshake-step-by-step) <sub>&nbsp;·&nbsp;Dec 20, 2026</sub><!-- ARTICLES:END -->
+- [Kubernetes Services: ClusterIP vs NodePort vs LoadBalancer](https://ni8hin.com/archive/kubernetes-services-clusterip-vs-nodeport-vs-loadbalancer) <sub>&nbsp;·&nbsp;Dec 26, 2026</sub><!-- ARTICLES:END -->
 
 ### Projects
 
