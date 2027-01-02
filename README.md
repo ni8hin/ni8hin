@@ -25,7 +25,7 @@ Kubernetes and OpenShift, AWS and Azure, Linux, CI/CD and automation.<br/>
 ### Latest videos
 
 <p>
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/YcXVaqN313s"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="We Shipped 2027 With Zero Downtime 🎆 #shorts" /></a><a href="https://www.youtube.com/watch?v=4ck0yGfFDpQ"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="IP Addresses and Subnet Masks Explained Simply &lpar;/24 Decoded&rpar;" /></a><a href="https://www.youtube.com/watch?v=N__WznSoDq0"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="Method Overloading in Java &lpar;How println Works&rpar; | Java for Beginners #20" /></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=Nz0OT_F9x64"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-1.svg" width="32.5%" alt="CIDR Notation Explained: What /24 and /16 Really Mean" /></a><a href="https://www.youtube.com/watch?v=MEndXiPATDs"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-2.svg" width="32.5%" alt="static in Java: Variables &amp; Methods &lpar;Why main Is static&rpar; | Java for Beginners #21" /></a><a href="https://www.youtube.com/watch?v=4ck0yGfFDpQ"><img src="https://raw.githubusercontent.com/ni8hin/ni8hin/output/video-3.svg" width="32.5%" alt="IP Addresses and Subnet Masks Explained Simply &lpar;/24 Decoded&rpar;" /></a><!-- YOUTUBE:END -->
 </p>
 
 ### Latest writing
